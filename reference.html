@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="rose-quartz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lovable Design System — Reusable Reference</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./design-system/tokens.css" />
+    <link rel="stylesheet" href="./design-system/reset.css" />
+    <link rel="stylesheet" href="./design-system/components.css" />
+    <link rel="stylesheet" href="./design-system/animations.css" />
+    <link rel="stylesheet" href="./styles/reference.css" />
+  </head>
+  <body>
+    <div class="ds-ambient-canvas" aria-hidden="true">
+      <div class="ds-orb ds-orb--1"></div>
+      <div class="ds-orb ds-orb--2"></div>
+      <div class="ds-orb ds-orb--3"></div>
+    </div>
+
+    <div class="ref-page">
+      <header class="ref-header">
+        <div class="ds-container ref-header__inner">
+          <div class="ref-brand">
+            <div class="ref-brand__mark" aria-hidden="true">DS</div>
+            <div>
+              <div class="ds-title">Lovable Design System</div>
+              <div class="ds-hint">Portable UI Kit for Proposal Studio &amp; Your Other Projects</div>
+            </div>
+          </div>
+          <nav class="ds-cluster" aria-label="Primary Navigation">
+            <a class="ds-btn ds-btn--secondary ds-btn--sm" href="./index.html">Proposal Studio</a>
+            <a class="ds-btn ds-btn--soft ds-btn--sm" href="./proposal.html">Live Proposal Demo</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="ds-container">
+        <section class="ref-hero ds-animate-in">
+          <span class="ds-badge" style="width: fit-content;">
+            <span class="ds-badge__dot"></span>
+            Zero-Dependency CSS Tokens &amp; ES Modules
+          </span>
+          <h1 class="ds-display ref-hero__title">
+            A calm, tactile, lovable UI foundation ready to drop into any project.
+          </h1>
+          <p class="ds-muted ref-hero__desc">
+            Every surface, token, button, modal, toast, and micro-interaction below lives inside
+            <code>design-system/</code> with zero coupling to the proposal app. Switch themes live to
+            test how your other project adapts.
+          </p>
+          <div class="ref-theme-bar" id="ref-theme-bar" role="group" aria-label="Theme Switcher"></div>
+        </section>
+
+        <div class="ref-grid">
+          <!-- 1. Quick Integration Snippet -->
+          <section class="ds-glass-card ref-section">
+            <div class="ref-section__head">
+              <div>
+                <h2 class="ds-title">1. Drop-In Integration</h2>
+                <p class="ds-hint">Copy the <code>design-system/</code> folder into your other project and include these links.</p>
+              </div>
+              <button class="ds-btn ds-btn--soft ds-btn--sm" type="button" data-copy-target="snippet-imports">
+                Copy Imports
+              </button>
+            </div>
+            <pre class="ref-code" id="snippet-imports"><code>&lt;html lang="en" data-theme="rose-quartz"&gt;
+&lt;link rel="stylesheet" href="./design-system/tokens.css" /&gt;
+&lt;link rel="stylesheet" href="./design-system/reset.css" /&gt;
+&lt;link rel="stylesheet" href="./design-system/components.css" /&gt;
+&lt;link rel="stylesheet" href="./design-system/animations.css" /&gt;</code></pre>
+          </section>
+
+          <!-- 2. Tokens & Swatches -->
+          <section class="ds-glass-card ref-section">
+            <div class="ref-section__head">
+              <div>
+                <h2 class="ds-title">2. Semantic Design Tokens</h2>
+                <p class="ds-hint">Click any swatch to copy its CSS variable name.</p>
+              </div>
+            </div>
+            <div class="ref-swatches" id="ref-swatches"></div>
+          </section>
+
+          <!-- 3. Typography & Badges -->
+          <section class="ds-glass-card ref-section">
+            <div class="ref-section__head">
+              <div>
+                <h2 class="ds-title">3. Typography &amp; Status Pills</h2>
+                <p class="ds-hint">Editorial serif display paired with clean sans-serif UI text.</p>
+              </div>
+            </div>
+            <div class="ds-stack">
+              <div class="ds-cluster">
+                <span class="ds-badge"><span class="ds-badge__dot"></span>Romantic Editorial</span>
+                <span class="ds-badge">Glassmorphic Surfaces</span>
+                <span class="ds-badge">Spring Micro-Interactions</span>
+              </div>
+              <p class="ds-display" style="font-size: var(--ds-text-3xl);">
+                Forever looks sweetest when built thoughtfully.
+              </p>
+              <p class="ds-muted">
+                Body copy uses Plus Jakarta Sans for readable forms, studio editors, and mobile cards.
+              </p>
+            </div>
+          </section>
+
+          <!-- 4. Buttons & Interactive Modules -->
+          <section class="ds-glass-card ref-section">
+            <div class="ref-section__head">
+              <div>
+                <h2 class="ds-title">4. Buttons &amp; JS Interactive Modules</h2>
+                <p class="ds-hint">Test reusable buttons, toast notifications, accessible modals, confetti, and evasive physics.</p>
+              </div>
+              <button class="ds-btn ds-btn--soft ds-btn--sm" type="button" data-copy-target="snippet-buttons">
+                Copy Button HTML
+              </button>
+            </div>
+
+            <div class="ds-cluster">
+              <button class="ds-btn ds-btn--primary ds-btn--pill" type="button" id="demo-confetti-btn">
+                Primary + Confetti
+              </button>
+              <button class="ds-btn ds-btn--secondary ds-btn--pill" type="button" id="demo-modal-btn">
+                Secondary + Open Modal
+              </button>
+              <button class="ds-btn ds-btn--soft ds-btn--pill" type="button" id="demo-toast-btn">
+                Soft + Show Toast
+              </button>
+              <button class="ds-btn ds-btn--ghost ds-btn--pill" type="button">
+                Ghost Action
+              </button>
+            </div>
+
+            <div class="ref-evasive-stage" id="demo-evasive-stage">
+              <p class="ds-hint" id="demo-evasive-status">
+                Interactive <code>evasive-button.js</code> playground — hover or tap "No" to watch bounded physics.
+              </p>
+              <div class="ds-cluster">
+                <button class="ds-btn ds-btn--primary ds-btn--pill" type="button" id="demo-yes-btn">
+                  Yes, always 💕
+                </button>
+                <button class="ds-btn ds-btn--secondary ds-btn--pill" type="button" id="demo-no-btn">
+                  No
+                </button>
+              </div>
+              <button class="ds-btn ds-btn--ghost ds-btn--sm" type="button" id="demo-reset-evasive">
+                Reset Playground
+              </button>
+            </div>
+
+            <pre class="ref-code" id="snippet-buttons"><code>&lt;button class="ds-btn ds-btn--primary ds-btn--pill"&gt;Primary CTA&lt;/button&gt;
+&lt;button class="ds-btn ds-btn--secondary ds-btn--pill"&gt;Secondary&lt;/button&gt;
+&lt;button class="ds-btn ds-btn--soft ds-btn--pill"&gt;Soft Accent&lt;/button&gt;</code></pre>
+          </section>
+
+          <!-- 5. Glass Cards & Form Controls -->
+          <section class="ds-glass-card ref-section">
+            <div class="ref-section__head">
+              <div>
+                <h2 class="ds-title">5. Form Controls &amp; Segmented Toggle</h2>
+                <p class="ds-hint">Consistent focus rings, tactile surfaces, and responsive controls.</p>
+              </div>
+              <button class="ds-btn ds-btn--soft ds-btn--sm" type="button" data-copy-target="snippet-card">
+                Copy Card HTML
+              </button>
+            </div>
+
+            <div class="ref-two-col">
+              <div class="ds-stack">
+                <div class="ds-field">
+                  <label class="ds-label" for="ref-sample-input">Text Input</label>
+                  <input
+                    id="ref-sample-input"
+                    class="ds-input"
+                    type="text"
+                    placeholder="Enter project or couple name..."
+                  />
+                </div>
+                <div class="ds-field">
+                  <label class="ds-label" for="ref-sample-select">Select Preset</label>
+                  <select id="ref-sample-select" class="ds-select">
+                    <option>Rose Quartz</option>
+                    <option>Midnight Velvet</option>
+                    <option>Champagne Gold</option>
+                    <option>Lavender Mist</option>
+                  </select>
+                </div>
+                <div class="ds-field">
+                  <span class="ds-label">Segmented Control</span>
+                  <div class="ds-segmented" id="demo-segmented">
+                    <button class="ds-segmented__item is-active" type="button" aria-pressed="true">
+                      Desktop
+                    </button>
+                    <button class="ds-segmented__item" type="button" aria-pressed="false">
+                      Mobile
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ds-glass-card ds-glass-card--elevated ds-glass-card--interactive" style="padding: var(--ds-space-6);">
+                <div class="ds-stack">
+                  <span class="ds-badge" style="width: fit-content;">Elevated Glass Card</span>
+                  <h3 class="ds-display" style="font-size: var(--ds-text-2xl);">Soft depth without harsh borders</h3>
+                  <p class="ds-muted">
+                    Uses <code>backdrop-filter</code>, a hairline inner top highlight, and theme-tinted shadows.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <pre class="ref-code" id="snippet-card"><code>&lt;article class="ds-glass-card ds-glass-card--elevated" style="padding: var(--ds-space-6)"&gt;
+  &lt;span class="ds-badge"&gt;Featured&lt;/span&gt;
+  &lt;h3 class="ds-display"&gt;Card Title&lt;/h3&gt;
+  &lt;p class="ds-muted"&gt;Clean glassmorphism driven by CSS custom properties.&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <!-- Reusable Modal Demo -->
+    <div class="ds-modal-backdrop" id="demo-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+      <div class="ds-modal">
+        <button class="ds-modal__close" type="button" data-modal-close aria-label="Close modal">
+          ✕
+        </button>
+        <div class="ds-stack">
+          <span class="ds-badge" style="width: fit-content;">Accessible Modal</span>
+          <h2 class="ds-display" id="demo-modal-title" style="font-size: var(--ds-text-2xl);">
+            Keyboard &amp; Focus Trapped
+          </h2>
+          <p class="ds-muted">
+            Press Escape, click outside the card, or use the close button. Focus returns cleanly to the trigger.
+          </p>
+          <div class="ds-cluster">
+            <button class="ds-btn ds-btn--primary ds-btn--pill" type="button" data-modal-close>
+              Got it
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./app/reference.js"></script>
+  </body>
+</html>

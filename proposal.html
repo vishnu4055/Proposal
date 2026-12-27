@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="rose-quartz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Special Question For You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./design-system/tokens.css" />
+    <link rel="stylesheet" href="./design-system/reset.css" />
+    <link rel="stylesheet" href="./design-system/components.css" />
+    <link rel="stylesheet" href="./design-system/animations.css" />
+    <link rel="stylesheet" href="./styles/proposal.css" />
+  </head>
+  <body>
+    <div class="ds-ambient-canvas" aria-hidden="true">
+      <div class="ds-orb ds-orb--1"></div>
+      <div class="ds-orb ds-orb--2"></div>
+      <div class="ds-orb ds-orb--3"></div>
+    </div>
+
+    <div class="proposal-page">
+      <main class="proposal-shell">
+        <div class="proposal-alert" id="proposal-alert" hidden>
+          <span id="proposal-alert-text">This proposal link looked incomplete, so a sample is shown instead.</span>
+          <a class="ds-btn ds-btn--soft ds-btn--sm ds-btn--pill" href="./index.html">
+            Create Your Own
+          </a>
+        </div>
+
+        <article class="ds-glass-card ds-glass-card--elevated proposal-card ds-animate-in" id="proposal-stage">
+          <span class="ds-badge">
+            <span class="ds-badge__dot"></span>
+            <span id="proposal-badge">For My Favorite Person</span>
+          </span>
+
+          <div class="proposal-media" id="proposal-media"></div>
+
+          <h1 class="ds-display proposal-headline" id="proposal-headline">
+            Will you be mine forever?
+          </h1>
+
+          <p class="proposal-message" id="proposal-message"></p>
+
+          <p class="proposal-signature" id="proposal-signature"></p>
+
+          <div class="proposal-actions">
+            <button
+              class="ds-btn ds-btn--primary ds-btn--lg ds-btn--pill proposal-yes-btn"
+              type="button"
+              id="proposal-yes-btn"
+            >
+              Yes! 💕
+            </button>
+            <button
+              class="ds-btn ds-btn--secondary ds-btn--lg ds-btn--pill proposal-no-btn"
+              type="button"
+              id="proposal-no-btn"
+            >
+              No
+            </button>
+          </div>
+
+          <p class="proposal-dodge-hint" id="proposal-dodge-hint" aria-live="polite"></p>
+        </article>
+      </main>
+
+      <footer class="proposal-footer" id="proposal-footer">
+        Made with <a href="./index.html">Couple Proposal Studio</a>
+      </footer>
+    </div>
+
+    <!-- Celebration Modal -->
+    <div
+      class="ds-modal-backdrop"
+      id="celebration-modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="celebration-title"
+    >
+      <div class="ds-modal">
+        <button class="ds-modal__close" type="button" data-modal-close aria-label="Close celebration">
+          ✕
+        </button>
+        <div class="ds-stack celebration-modal">
+          <div class="celebration-heart ds-pulse-heart" aria-hidden="true">💖</div>
+          <span class="ds-badge">She Said Yes</span>
+          <h2 class="ds-display" id="celebration-title" style="font-size: var(--ds-text-2xl);"></h2>
+          <p class="ds-muted" id="celebration-message"></p>
+          <div class="celebration-couple-date" id="celebration-couple-date"></div>
+          <div class="ds-cluster" style="justify-content: center; padding-top: var(--ds-space-2);">
+            <button class="ds-btn ds-btn--primary ds-btn--pill" type="button" id="replay-confetti-btn">
+              Celebrate Again ✨
+            </button>
+            <a class="ds-btn ds-btn--secondary ds-btn--pill" href="./index.html" id="create-own-link">
+              Create One Too
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./app/proposal.js"></script>
+  </body>
+</html>

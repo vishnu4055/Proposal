@@ -1,0 +1,199 @@
+/* ==========================================================================
+   Design System Reference Page Styles
+   ========================================================================== */
+
+.ref-page {
+  position: relative;
+  z-index: 1;
+  padding-bottom: var(--ds-space-16);
+}
+
+.ref-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  background: var(--ds-surface-glass);
+  border-bottom: 1px solid var(--ds-border);
+}
+
+.ref-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ds-space-4);
+  padding-block: var(--ds-space-4);
+}
+
+.ref-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-3);
+}
+
+.ref-brand__mark {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-accent-gradient);
+  color: var(--ds-accent-contrast);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  box-shadow: var(--ds-shadow-accent);
+}
+
+.ref-hero {
+  padding-block: var(--ds-space-12) var(--ds-space-8);
+  display: grid;
+  gap: var(--ds-space-6);
+}
+
+.ref-hero__title {
+  font-size: var(--ds-text-3xl);
+  max-width: 18ch;
+}
+
+.ref-hero__desc {
+  max-width: 62ch;
+  font-size: var(--ds-text-lg);
+}
+
+.ref-theme-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-space-3);
+}
+
+.ref-theme-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: var(--ds-radius-pill);
+  border: 1px solid var(--ds-border);
+  background: var(--ds-surface-strong);
+  font-size: var(--ds-text-xs);
+  font-weight: 600;
+  transition: transform var(--ds-duration-fast) var(--ds-ease-spring),
+    border-color var(--ds-duration-fast) ease,
+    box-shadow var(--ds-duration-fast) ease;
+}
+
+.ref-theme-chip[aria-pressed="true"] {
+  border-color: var(--ds-accent);
+  box-shadow: 0 0 0 3px var(--ds-ring);
+  transform: translateY(-1px);
+}
+
+.ref-theme-dots {
+  display: inline-flex;
+  align-items: center;
+}
+
+.ref-theme-dots span {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.ref-theme-dots span + span {
+  margin-left: -0.25rem;
+}
+
+.ref-grid {
+  display: grid;
+  gap: var(--ds-space-6);
+}
+
+.ref-section {
+  padding: var(--ds-space-8);
+  display: grid;
+  gap: var(--ds-space-6);
+}
+
+.ref-section__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--ds-space-3);
+}
+
+.ref-swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: var(--ds-space-4);
+}
+
+.ref-swatch {
+  padding: var(--ds-space-3);
+  border-radius: var(--ds-radius-md);
+  border: 1px solid var(--ds-border);
+  background: var(--ds-surface-strong);
+  display: grid;
+  gap: var(--ds-space-2);
+  text-align: left;
+  transition: transform var(--ds-duration-fast) var(--ds-ease-spring),
+    border-color var(--ds-duration-fast) ease;
+}
+
+.ref-swatch:hover {
+  transform: translateY(-2px);
+  border-color: var(--ds-border-strong);
+}
+
+.ref-swatch__color {
+  height: 3.4rem;
+  border-radius: var(--ds-radius-sm);
+  border: 1px solid var(--ds-border);
+}
+
+.ref-swatch__name {
+  font-family: var(--ds-font-mono);
+  font-size: var(--ds-text-xs);
+  font-weight: 600;
+}
+
+.ref-swatch__val {
+  font-family: var(--ds-font-mono);
+  font-size: 0.72rem;
+  color: var(--ds-text-subtle);
+}
+
+.ref-two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--ds-space-6);
+}
+
+.ref-code {
+  margin: 0;
+  padding: var(--ds-space-4);
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-surface-subtle);
+  border: 1px solid var(--ds-border);
+  font-family: var(--ds-font-mono);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  color: var(--ds-text);
+}
+
+.ref-evasive-stage {
+  position: relative;
+  min-height: 180px;
+  padding: var(--ds-space-6);
+  border-radius: var(--ds-radius-lg);
+  border: 1px dashed var(--ds-border-strong);
+  background: var(--ds-surface-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-space-4);
+  overflow: hidden;
+}

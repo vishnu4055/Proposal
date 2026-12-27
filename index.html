@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="rose-quartz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Couple Proposal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./design-system/tokens.css" />
+    <link rel="stylesheet" href="./design-system/reset.css" />
+    <link rel="stylesheet" href="./design-system/components.css" />
+    <link rel="stylesheet" href="./design-system/animations.css" />
+    <link rel="stylesheet" href="./styles/studio.css" />
+  </head>
+  <body>
+    <div class="ds-ambient-canvas" aria-hidden="true">
+      <div class="ds-orb ds-orb--1"></div>
+      <div class="ds-orb ds-orb--2"></div>
+      <div class="ds-orb ds-orb--3"></div>
+    </div>
+
+    <div class="studio-page">
+      <header class="studio-header">
+        <div class="ds-container studio-header__inner">
+          <div class="studio-brand">
+            <div class="studio-brand__icon" aria-hidden="true">💌</div>
+            <div>
+              <div class="ds-title">Impresive proposal</div>
+              <div class="ds-hint">Personalize, preview live, and share a romantic moment</div>
+            </div>
+          </div>
+
+          <nav class="ds-cluster" aria-label="Studio Navigation">
+            <a class="ds-btn ds-btn--ghost ds-btn--sm" href="./reference.html">
+              Design System Reference
+            </a>
+            <a class="ds-btn ds-btn--secondary ds-btn--sm" href="./proposal.html" target="_blank" rel="noopener">
+              View Demo
+            </a>
+            <button class="ds-btn ds-btn--primary ds-btn--sm ds-btn--pill" type="button" id="header-share-btn">
+              Generate Share Link
+            </button>
+          </nav>
+        </div>
+      </header>
+
+      <main class="ds-container">
+        <section class="studio-hero ds-animate-in">
+          <span class="ds-badge" style="width: fit-content;">
+            <span class="ds-badge__dot"></span>
+            Made for Every Couple • Zero Login Required
+          </span>
+          <h1 class="ds-display studio-hero__title">
+            Impress your girlfriend with a proposal built just for the two of you.
+          </h1>
+          <p class="ds-muted studio-hero__subtitle">
+            Choose a romantic mood, write your note, customize the playful escaping “No” button, and
+            send a private link or downloadable keepsake in seconds.
+          </p>
+
+          <div class="studio-templates" id="template-pills" role="group" aria-label="Starter Templates">
+            <span class="ds-hint">Quick templates:</span>
+          </div>
+        </section>
+
+        <!-- Mobile Switcher -->
+        <div class="studio-mobile-tabs">
+          <div class="ds-segmented" id="mobile-tab-toggle">
+            <button class="ds-segmented__item is-active" type="button" data-tab="editor" aria-pressed="true">
+              Customize
+            </button>
+            <button class="ds-segmented__item" type="button" data-tab="preview" aria-pressed="false">
+              Live Preview
+            </button>
+          </div>
+        </div>
+
+        <section class="studio-workspace" id="studio-workspace" data-mobile-tab="editor">
+          <!-- Left: Form Editor -->
+          <form class="ds-glass-card studio-editor" id="proposal-form">
+            <div class="studio-section">
+              <div class="studio-section__title">
+                <span class="studio-section__num">1</span>
+                Couple &amp; Theme Mood
+              </div>
+
+              <div class="studio-row-2">
+                <div class="ds-field">
+                  <label class="ds-label" for="input-sender">Your Name</label>
+                  <input class="ds-input" id="input-sender" name="senderName" maxlength="40" required />
+                </div>
+                <div class="ds-field">
+                  <label class="ds-label" for="input-partner">Girlfriend's Name</label>
+                  <input class="ds-input" id="input-partner" name="partnerName" maxlength="40" required />
+                </div>
+              </div>
+
+              <div class="ds-field">
+                <label class="ds-label" for="input-badge">Top Ribbon Tag</label>
+                <input class="ds-input" id="input-badge" name="badge" maxlength="60" />
+              </div>
+
+              <div class="ds-field">
+                <span class="ds-label">Theme Palette</span>
+                <div class="studio-theme-grid" id="studio-theme-grid" role="group" aria-label="Theme Palette"></div>
+              </div>
+
+              <div class="studio-row-2">
+                <div class="ds-field">
+                  <label class="ds-label" for="input-artwork">Fallback Emblem</label>
+                  <select class="ds-select" id="input-artwork" name="artwork"></select>
+                </div>
+                <div class="ds-field">
+                  <label class="ds-label" for="input-photo">Couple Photo URL (Optional)</label>
+                  <input
+                    class="ds-input"
+                    id="input-photo"
+                    name="photoUrl"
+                    type="url"
+                    placeholder="https://images.unsplash.com/..."
+                  />
+                </div>
+              </div>
+            </div>
+
+            <hr class="ds-divider" />
+
+            <div class="studio-section">
+              <div class="studio-section__title">
+                <span class="studio-section__num">2</span>
+                Proposal Question &amp; Playful Finale
+              </div>
+
+              <div class="ds-field">
+                <label class="ds-label" for="input-headline">Big Question Headline</label>
+                <input class="ds-input" id="input-headline" name="headline" maxlength="120" required />
+              </div>
+
+              <div class="ds-field">
+                <label class="ds-label" for="input-message">Heartfelt Message</label>
+                <textarea class="ds-textarea" id="input-message" name="message" maxlength="520"></textarea>
+              </div>
+
+              <div class="studio-row-2">
+                <div class="ds-field">
+                  <label class="ds-label" for="input-yes">“Yes” Button Label</label>
+                  <input class="ds-input" id="input-yes" name="yesLabel" maxlength="48" />
+                </div>
+                <div class="ds-field">
+                  <label class="ds-label" for="input-no">“No” Button Label</label>
+                  <input class="ds-input" id="input-no" name="noLabel" maxlength="32" />
+                </div>
+              </div>
+
+              <div class="ds-field">
+                <label class="ds-label" for="input-dodges">Playful “No” Dodge Messages (one per line)</label>
+                <textarea class="ds-textarea" id="input-dodges" name="dodgeMessages" rows="3"></textarea>
+              </div>
+            </div>
+
+            <hr class="ds-divider" />
+
+            <div class="studio-section">
+              <div class="studio-section__title">
+                <span class="studio-section__num">3</span>
+                After She Says “Yes”
+              </div>
+
+              <div class="ds-field">
+                <label class="ds-label" for="input-cel-title">Celebration Headline</label>
+                <input class="ds-input" id="input-cel-title" name="celebrationTitle" maxlength="110" />
+              </div>
+
+              <div class="ds-field">
+                <label class="ds-label" for="input-cel-msg">Celebration Note</label>
+                <textarea class="ds-textarea" id="input-cel-msg" name="celebrationMessage" maxlength="360"></textarea>
+              </div>
+
+              <label class="studio-toggle-row">
+                <span>Play gentle celebration chime on “Yes”</span>
+                <input type="checkbox" id="input-sound" name="soundEnabled" checked />
+              </label>
+            </div>
+
+            <div class="studio-editor-actions">
+              <button class="ds-btn ds-btn--primary ds-btn--lg ds-btn--pill" type="submit">
+                Generate Shareable Link &amp; QR
+              </button>
+              <button class="ds-btn ds-btn--secondary ds-btn--pill" type="button" id="export-html-btn">
+                Download Standalone HTML Keepsake
+              </button>
+            </div>
+          </form>
+
+          <!-- Right: Live Interactive Preview -->
+          <div class="ds-glass-card studio-preview-pane">
+            <div class="studio-preview-bar">
+              <div class="ds-segmented" id="viewport-toggle" role="group" aria-label="Preview Viewport">
+                <button class="ds-segmented__item is-active" type="button" data-viewport="desktop" aria-pressed="true">
+                  Desktop
+                </button>
+                <button class="ds-segmented__item" type="button" data-viewport="mobile" aria-pressed="false">
+                  Mobile (390px)
+                </button>
+              </div>
+
+              <div class="ds-cluster">
+                <button class="ds-btn ds-btn--ghost ds-btn--sm" type="button" id="reset-preview-btn">
+                  Reset Finale
+                </button>
+                <button class="ds-btn ds-btn--soft ds-btn--sm ds-btn--pill" type="button" id="open-fullscreen-btn">
+                  Open Fullscreen ↗
+                </button>
+              </div>
+            </div>
+
+            <div class="studio-preview-stage">
+              <iframe
+                id="preview-frame"
+                class="studio-preview-frame"
+                src="./proposal.html?preview=1"
+                title="Live interactive proposal preview"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Share Link & QR Modal -->
+    <div
+      class="ds-modal-backdrop"
+      id="share-modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="share-modal-title"
+    >
+      <div class="ds-modal">
+        <button class="ds-modal__close" type="button" data-modal-close aria-label="Close share dialog">
+          ✕
+        </button>
+        <div class="ds-stack">
+          <span class="ds-badge" style="width: fit-content;">Ready to Surprise Her</span>
+          <h2 class="ds-display" id="share-modal-title" style="font-size: var(--ds-text-2xl);">
+            Your Private Proposal Link
+          </h2>
+          <p class="ds-muted" style="font-size: var(--ds-text-sm);">
+            Send this link over WhatsApp, iMessage, or Instagram—or let her scan the QR code right off your screen.
+          </p>
+
+          <div class="share-qr-box" id="share-qr-box"></div>
+
+          <div class="ds-field">
+            <label class="ds-label" for="share-url-input">Shareable URL</label>
+            <div class="share-url-row">
+              <input class="ds-input" id="share-url-input" type="text" readonly />
+              <button class="ds-btn ds-btn--primary" type="button" id="copy-share-url-btn">
+                Copy
+              </button>
+            </div>
+            <span class="ds-hint" id="share-url-stats"></span>
+          </div>
+
+          <div class="ds-cluster" style="justify-content: space-between;">
+            <a class="ds-btn ds-btn--soft ds-btn--pill" id="visit-share-url-link" href="./proposal.html" target="_blank" rel="noopener">
+              Test Shared Link ↗
+            </a>
+            <button class="ds-btn ds-btn--secondary ds-btn--pill" type="button" id="modal-export-btn">
+              Download HTML
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./app/builder.js"></script>
+  </body>
+</html>
